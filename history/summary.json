@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1506,
-    "timeDay": 685,
-    "timeWeek": 435,
-    "timeMonth": 451,
-    "timeYear": 520,
+    "time": 1495,
+    "timeDay": 565,
+    "timeWeek": 465,
+    "timeMonth": 450,
+    "timeYear": 513,
     "dailyMinutesDown": {}
   },
   {
@@ -29,10 +29,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 336,
-    "timeDay": 269,
-    "timeWeek": 296,
-    "timeMonth": 329,
-    "timeYear": 316,
+    "timeDay": 280,
+    "timeWeek": 318,
+    "timeMonth": 327,
+    "timeYear": 315,
     "dailyMinutesDown": {}
   },
   {
@@ -47,9 +47,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 562,
-    "timeDay": 625,
-    "timeWeek": 496,
-    "timeMonth": 446,
+    "timeDay": 578,
+    "timeWeek": 528,
+    "timeMonth": 444,
     "timeYear": 522,
     "dailyMinutesDown": {}
   },
@@ -65,10 +65,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 516,
-    "timeDay": 467,
-    "timeWeek": 419,
-    "timeMonth": 336,
-    "timeYear": 511,
+    "timeDay": 440,
+    "timeWeek": 436,
+    "timeMonth": 338,
+    "timeYear": 510,
     "dailyMinutesDown": {}
   },
   {
@@ -82,11 +82,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 574,
-    "timeDay": 525,
-    "timeWeek": 415,
-    "timeMonth": 402,
-    "timeYear": 579,
+    "time": 573,
+    "timeDay": 452,
+    "timeWeek": 409,
+    "timeMonth": 400,
+    "timeYear": 578,
     "dailyMinutesDown": {}
   },
   {
@@ -102,9 +102,9 @@
     "uptimeYear": "100.00%",
     "time": 551,
     "timeDay": 529,
-    "timeWeek": 419,
-    "timeMonth": 397,
-    "timeYear": 544,
+    "timeWeek": 457,
+    "timeMonth": 395,
+    "timeYear": 545,
     "dailyMinutesDown": {}
   },
   {
@@ -118,11 +118,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1140,
-    "timeDay": 1674,
-    "timeWeek": 1396,
-    "timeMonth": 1508,
-    "timeYear": 1189,
+    "time": 1139,
+    "timeDay": 1241,
+    "timeWeek": 1345,
+    "timeMonth": 1478,
+    "timeYear": 1188,
     "dailyMinutesDown": {}
   }
 ]
